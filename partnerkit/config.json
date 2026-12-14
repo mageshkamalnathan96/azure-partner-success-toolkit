@@ -1,0 +1,25 @@
+{
+  "health_weights": {
+    "consumption_trend": 30,
+    "engagement": 20,
+    "escalations": 20,
+    "program_usage": 15,
+    "renewal": 15
+  },
+  "health_rag": {"green": 75, "amber": 50},
+  "stage_probability": {
+    "Qualify": 0.10,
+    "Propose": 0.30,
+    "Negotiate": 0.60,
+    "Commit": 0.90
+  },
+  "plays": {
+    "backup_pct_of_vm": 0.10,
+    "monitor_pct_of_vm": 0.05,
+    "site_recovery_pct_of_vm": 0.08,
+    "site_recovery_min_vm_mrr": 3000,
+    "reservation_min_vm_mrr": 2000,
+    "reservation_max_variation_pct": 10,
+    "reservation_savings_pct": 0.30
+  }
+}

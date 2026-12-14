@@ -1,0 +1,65 @@
+opportunity_id,partner_id,type,product,annual_value_cad,stage,close_date
+OPP-1001,P101,Upsell,Virtual Machines (capacity),41300.0,Propose,2027-01-25
+OPP-1002,P102,Upsell,Virtual Machines (capacity),58200.0,Negotiate,2027-01-11
+OPP-1003,P102,Renewal,Azure plan renewal,46400.0,Negotiate,2027-03-04
+OPP-1004,P102,Cross-sell,Azure Backup,58700.0,Negotiate,2027-01-12
+OPP-1005,P103,Renewal,Azure plan renewal,30200.0,Qualify,2027-01-29
+OPP-1006,P103,Cross-sell,Azure Virtual Desktop,41500.0,Negotiate,2026-12-31
+OPP-1007,P103,Cross-sell,Reserved Instances,58600.0,Propose,2026-12-08
+OPP-1008,P104,Cross-sell,Azure Backup,30800.0,Commit,2027-02-24
+OPP-1009,P104,Cross-sell,Azure Backup,7100.0,Won,2027-04-12
+OPP-1010,P104,Upsell,Virtual Machines (capacity),56500.0,Propose,2027-02-16
+OPP-1011,P105,Cross-sell,Reserved Instances,52500.0,Commit,2026-11-08
+OPP-1012,P105,Upsell,Virtual Machines (capacity),47800.0,Negotiate,2027-04-26
+OPP-1013,P105,Upsell,Virtual Machines (capacity),53900.0,Negotiate,2027-01-14
+OPP-1014,P106,Upsell,Virtual Machines (capacity),31300.0,Propose,2026-11-13
+OPP-1015,P106,Cross-sell,Azure Monitor,10300.0,Propose,2027-01-28
+OPP-1016,P107,Cross-sell,Azure Backup,8200.0,Commit,2026-11-02
+OPP-1017,P108,Cross-sell,Azure Virtual Desktop,14400.0,Propose,2026-12-27
+OPP-1018,P108,Renewal,Azure plan renewal,55000.0,Propose,2027-06-15
+OPP-1019,P108,Cross-sell,Azure Virtual Desktop,18700.0,Negotiate,2027-03-12
+OPP-1020,P109,Cross-sell,Azure Monitor,22700.0,Won,2026-11-16
+OPP-1021,P109,Cross-sell,Azure Monitor,21700.0,Commit,2026-12-04
+OPP-1022,P109,Upsell,Virtual Machines (capacity),41700.0,Lost,2027-05-26
+OPP-1023,P110,Cross-sell,Azure Site Recovery,45600.0,Qualify,2027-02-20
+OPP-1024,P110,Renewal,Azure plan renewal,11200.0,Qualify,2027-06-07
+OPP-1025,P111,Cross-sell,Azure Monitor,23000.0,Negotiate,2027-01-09
+OPP-1026,P111,Upsell,Virtual Machines (capacity),48800.0,Qualify,2026-10-30
+OPP-1027,P112,Renewal,Azure plan renewal,47500.0,Commit,2027-01-08
+OPP-1028,P112,Upsell,Virtual Machines (capacity),44300.0,Qualify,2027-01-20
+OPP-1029,P112,Upsell,Virtual Machines (capacity),34200.0,Propose,2027-03-13
+OPP-1030,P113,Renewal,Azure plan renewal,9500.0,Won,2027-05-02
+OPP-1031,P113,Renewal,Azure plan renewal,55900.0,Negotiate,2027-02-28
+OPP-1032,P113,Upsell,Virtual Machines (capacity),48700.0,Propose,2027-03-25
+OPP-1033,P114,Cross-sell,Azure Virtual Desktop,33500.0,Propose,2027-03-23
+OPP-1034,P114,Upsell,Virtual Machines (capacity),32800.0,Propose,2027-06-11
+OPP-1035,P114,Cross-sell,Azure Site Recovery,7700.0,Propose,2026-11-10
+OPP-1036,P115,Cross-sell,Azure Backup,12200.0,Won,2027-05-02
+OPP-1037,P115,Renewal,Azure plan renewal,21200.0,Qualify,2027-01-14
+OPP-1038,P116,Upsell,Virtual Machines (capacity),29900.0,Lost,2027-01-03
+OPP-1039,P116,Cross-sell,Azure Virtual Desktop,12700.0,Commit,2027-03-27
+OPP-1040,P116,Cross-sell,Azure Monitor,46800.0,Commit,2027-02-17
+OPP-1041,P117,Upsell,Virtual Machines (capacity),8000.0,Negotiate,2027-03-30
+OPP-1042,P117,Cross-sell,Azure Virtual Desktop,15700.0,Qualify,2027-04-02
+OPP-1043,P117,Cross-sell,Azure Monitor,6000.0,Won,2027-01-30
+OPP-1044,P118,Upsell,Virtual Machines (capacity),26800.0,Lost,2027-01-08
+OPP-1045,P118,Cross-sell,Azure Site Recovery,44100.0,Qualify,2027-03-09
+OPP-1046,P118,Cross-sell,Azure Backup,34200.0,Won,2027-03-12
+OPP-1047,P119,Upsell,Virtual Machines (capacity),18600.0,Propose,2027-01-11
+OPP-1048,P119,Cross-sell,Reserved Instances,47200.0,Propose,2026-11-25
+OPP-1049,P120,Upsell,Virtual Machines (capacity),6400.0,Won,2027-05-30
+OPP-1050,P120,Renewal,Azure plan renewal,6700.0,Negotiate,2027-03-07
+OPP-1051,P121,Cross-sell,Azure Monitor,56600.0,Commit,2027-02-15
+OPP-1052,P122,Cross-sell,Reserved Instances,27400.0,Qualify,2027-02-13
+OPP-1053,P122,Cross-sell,Azure Site Recovery,31700.0,Qualify,2026-11-17
+OPP-1054,P123,Upsell,Virtual Machines (capacity),51300.0,Commit,2027-04-11
+OPP-1055,P124,Cross-sell,Azure Backup,35700.0,Qualify,2027-02-09
+OPP-1056,P124,Upsell,Virtual Machines (capacity),39800.0,Propose,2027-03-22
+OPP-1057,P124,Cross-sell,Azure Backup,6600.0,Won,2026-11-10
+OPP-1058,P125,Upsell,Virtual Machines (capacity),29900.0,Propose,2027-04-24
+OPP-1059,P128,Cross-sell,Azure Backup,51300.0,Qualify,2027-04-10
+OPP-1060,P128,Upsell,Virtual Machines (capacity),25000.0,Negotiate,2027-03-03
+OPP-1061,P129,Cross-sell,Azure Backup,48700.0,Negotiate,2026-12-05
+OPP-1062,P130,Cross-sell,Azure Monitor,6400.0,Qualify,2027-04-09
+OPP-1063,P130,Cross-sell,Azure Monitor,45900.0,Qualify,2027-05-30
+OPP-1064,P130,Cross-sell,Reserved Instances,7600.0,Negotiate,2026-11-18

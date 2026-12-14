@@ -1,0 +1,31 @@
+partner_id,partner_name,segment,region,lifecycle_stage,renewal_date,last_cadence_call,open_escalations,program_usage_pct
+P101,Lakeview IT Solutions,SMB-focused MSP,Vaughan,Grow,2027-08-13,2026-11-23,0,65
+P102,Northbridge Managed Services,SMB-focused MSP,Markham,Grow,2027-07-28,2026-10-16,0,80
+P103,Credit River Cloud,Mid-market MSP,Toronto,Grow,2027-08-06,2026-10-01,0,80
+P104,Humber Tech Partners,SMB-focused MSP,Markham,Grow,2027-05-19,2026-11-23,1,95
+P105,Port Credit Systems,Mid-market MSP,Oakville,Grow,2027-05-09,2026-10-31,0,65
+P106,Bayview Networks,SMB-focused MSP,Vaughan,Grow,2027-07-29,2026-11-09,0,65
+P107,Ridgeway Digital,Enterprise reseller,Vaughan,Grow,2027-01-29,2026-11-23,0,20
+P108,Maple Grove IT,Mid-market MSP,Markham,Grow,2027-01-05,2026-10-31,0,50
+P109,Trillium Cloud Works,Mid-market MSP,Markham,Grow,2027-06-27,2026-10-16,0,50
+P110,Kingsway Technology Group,Enterprise reseller,Mississauga,Grow,2027-04-06,2026-10-16,0,65
+P111,Etobicoke Data Services,Mid-market MSP,Brampton,Grow,2026-12-06,2026-10-16,0,80
+P112,Oakville Cloud Partners,SMB-focused MSP,Mississauga,Retain,2026-11-21,2026-11-16,1,95
+P113,Brampton IT Care,Mid-market MSP,Mississauga,Retain,2027-01-09,2026-10-01,0,20
+P114,Don Valley Systems,SMB-focused MSP,Mississauga,Retain,2027-05-29,2026-11-23,1,95
+P115,Scarborough Tech Hub,SMB-focused MSP,Brampton,Retain,2027-05-12,2026-08-27,1,65
+P116,Rouge River Computing,Mid-market MSP,Mississauga,Retain,2027-04-05,2026-10-31,0,20
+P117,Milton Managed IT,Mid-market MSP,Toronto,Retain,2027-03-02,2026-11-16,0,95
+P118,Halton Cloud Services,SMB-focused MSP,Brampton,Retain,2027-07-06,2026-08-27,0,95
+P119,Peel Networks,SMB-focused MSP,Brampton,Retain,2027-05-12,2026-11-23,0,95
+P120,Lakeshore Infrastructure,SMB-focused MSP,Toronto,Retain,2027-08-08,2026-10-16,1,80
+P121,Queensway IT,Enterprise reseller,Mississauga,Retain,2027-05-04,2026-11-09,1,50
+P122,Islington Systems,Enterprise reseller,Vaughan,Retain,2027-07-18,2026-11-23,2,20
+P123,Meadowvale Tech,Enterprise reseller,Brampton,Retain,2026-11-23,2026-10-01,1,80
+P124,Streetsville Cloud,Mid-market MSP,Oakville,Retain,2027-09-04,2026-11-16,0,95
+P125,Clarkson IT Partners,Mid-market MSP,Toronto,Retain,2027-05-26,2026-10-01,3,20
+P126,Erin Mills Digital,Mid-market MSP,Vaughan,Retain,2027-05-16,2026-08-02,0,10
+P127,Heartland Managed Services,Enterprise reseller,Toronto,Retain,2027-08-05,2026-08-02,1,10
+P128,Sheridan Cloud Group,Mid-market MSP,Vaughan,Activate,2026-11-29,2026-11-09,0,20
+P129,Square One Technologies,SMB-focused MSP,Oakville,Activate,2027-07-01,2026-08-27,1,80
+P130,Cooksville IT Solutions,SMB-focused MSP,Vaughan,Activate,2027-09-06,2026-08-27,0,95

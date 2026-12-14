@@ -1,0 +1,1807 @@
+partner_id,month,service,revenue_cad
+P101,2025-11,Virtual Machines,2301.78
+P101,2025-11,Storage,524.38
+P101,2025-11,Networking,195.64
+P101,2025-11,Azure Backup,226.15
+P101,2025-11,Azure Monitor,123.99
+P101,2025-12,Virtual Machines,2349.9
+P101,2025-12,Storage,549.48
+P101,2025-12,Networking,203.13
+P101,2025-12,Azure Backup,248.37
+P101,2025-12,Azure Monitor,121.05
+P101,2026-01,Virtual Machines,2563.4
+P101,2026-01,Storage,543.97
+P101,2026-01,Networking,198.51
+P101,2026-01,Azure Backup,260.98
+P101,2026-01,Azure Monitor,125.29
+P101,2026-02,Virtual Machines,2593.29
+P101,2026-02,Storage,586.78
+P101,2026-02,Networking,194.67
+P101,2026-02,Azure Backup,261.69
+P101,2026-02,Azure Monitor,122.51
+P101,2026-03,Virtual Machines,2489.07
+P101,2026-03,Storage,555.74
+P101,2026-03,Networking,213.95
+P101,2026-03,Azure Backup,258.89
+P101,2026-03,Azure Monitor,126.17
+P101,2026-04,Virtual Machines,2666.08
+P101,2026-04,Storage,607.14
+P101,2026-04,Networking,204.83
+P101,2026-04,Azure Backup,259.32
+P101,2026-04,Azure Monitor,136.03
+P101,2026-05,Virtual Machines,2776.73
+P101,2026-05,Storage,628.4
+P101,2026-05,Networking,227.37
+P101,2026-05,Azure Backup,286.72
+P101,2026-05,Azure Monitor,130.81
+P101,2026-06,Virtual Machines,2809.43
+P101,2026-06,Storage,607.57
+P101,2026-06,Networking,219.89
+P101,2026-06,Azure Backup,269.41
+P101,2026-06,Azure Monitor,140.15
+P101,2026-07,Virtual Machines,2982.03
+P101,2026-07,Storage,627.62
+P101,2026-07,Networking,224.04
+P101,2026-07,Azure Backup,284.8
+P101,2026-07,Azure Monitor,139.28
+P101,2026-08,Virtual Machines,2812.5
+P101,2026-08,Storage,654.44
+P101,2026-08,Networking,244.18
+P101,2026-08,Azure Backup,276.7
+P101,2026-08,Azure Monitor,139.33
+P101,2026-09,Virtual Machines,2977.83
+P101,2026-09,Storage,658.35
+P101,2026-09,Networking,233.39
+P101,2026-09,Azure Backup,311.39
+P101,2026-09,Azure Monitor,142.81
+P101,2026-10,Virtual Machines,3069.0
+P101,2026-10,Storage,688.99
+P101,2026-10,Networking,238.39
+P101,2026-10,Azure Backup,311.0
+P101,2026-10,Azure Monitor,158.04
+P101,2026-11,Virtual Machines,2987.71
+P101,2026-11,Storage,708.58
+P101,2026-11,Networking,239.15
+P101,2026-11,Azure Backup,306.81
+P101,2026-11,Azure Monitor,149.25
+P102,2025-11,Virtual Machines,1945.19
+P102,2025-11,Storage,429.34
+P102,2025-11,Networking,158.19
+P102,2025-11,Azure Backup,192.78
+P102,2025-11,Azure SQL Database,667.66
+P102,2025-12,Virtual Machines,2124.83
+P102,2025-12,Storage,471.25
+P102,2025-12,Networking,167.48
+P102,2025-12,Azure Backup,203.9
+P102,2025-12,Azure SQL Database,697.43
+P102,2026-01,Virtual Machines,2098.47
+P102,2026-01,Storage,471.01
+P102,2026-01,Networking,159.55
+P102,2026-01,Azure Backup,203.28
+P102,2026-01,Azure SQL Database,757.37
+P102,2026-02,Virtual Machines,2224.69
+P102,2026-02,Storage,476.23
+P102,2026-02,Networking,170.17
+P102,2026-02,Azure Backup,216.03
+P102,2026-02,Azure SQL Database,776.23
+P102,2026-03,Virtual Machines,2200.31
+P102,2026-03,Storage,471.61
+P102,2026-03,Networking,180.13
+P102,2026-03,Azure Backup,208.54
+P102,2026-03,Azure SQL Database,781.7
+P102,2026-04,Virtual Machines,2135.76
+P102,2026-04,Storage,498.0
+P102,2026-04,Networking,181.99
+P102,2026-04,Azure Backup,232.15
+P102,2026-04,Azure SQL Database,791.54
+P102,2026-05,Virtual Machines,2270.82
+P102,2026-05,Storage,527.47
+P102,2026-05,Networking,190.84
+P102,2026-05,Azure Backup,220.84
+P102,2026-05,Azure SQL Database,769.85
+P102,2026-06,Virtual Machines,2231.11
+P102,2026-06,Storage,512.57
+P102,2026-06,Networking,180.65
+P102,2026-06,Azure Backup,242.83
+P102,2026-06,Azure SQL Database,832.54
+P102,2026-07,Virtual Machines,2401.37
+P102,2026-07,Storage,517.02
+P102,2026-07,Networking,191.25
+P102,2026-07,Azure Backup,232.51
+P102,2026-07,Azure SQL Database,809.29
+P102,2026-08,Virtual Machines,2412.12
+P102,2026-08,Storage,548.51
+P102,2026-08,Networking,196.33
+P102,2026-08,Azure Backup,233.11
+P102,2026-08,Azure SQL Database,872.71
+P102,2026-09,Virtual Machines,2560.14
+P102,2026-09,Storage,564.13
+P102,2026-09,Networking,189.53
+P102,2026-09,Azure Backup,248.28
+P102,2026-09,Azure SQL Database,834.06
+P102,2026-10,Virtual Machines,2459.11
+P102,2026-10,Storage,570.99
+P102,2026-10,Networking,198.31
+P102,2026-10,Azure Backup,259.16
+P102,2026-10,Azure SQL Database,872.99
+P102,2026-11,Virtual Machines,2562.67
+P102,2026-11,Storage,559.26
+P102,2026-11,Networking,215.63
+P102,2026-11,Azure Backup,253.84
+P102,2026-11,Azure SQL Database,907.3
+P103,2025-11,Virtual Machines,4646.91
+P103,2025-11,Storage,976.22
+P103,2025-11,Networking,370.67
+P103,2025-11,Azure Monitor,225.75
+P103,2025-12,Virtual Machines,4532.77
+P103,2025-12,Storage,1001.42
+P103,2025-12,Networking,377.34
+P103,2025-12,Azure Monitor,217.53
+P103,2026-01,Virtual Machines,4732.1
+P103,2026-01,Storage,977.6
+P103,2026-01,Networking,364.19
+P103,2026-01,Azure Monitor,234.93
+P103,2026-02,Virtual Machines,4732.99
+P103,2026-02,Storage,1080.13
+P103,2026-02,Networking,377.57
+P103,2026-02,Azure Monitor,234.28
+P103,2026-03,Virtual Machines,5080.95
+P103,2026-03,Storage,1089.87
+P103,2026-03,Networking,372.24
+P103,2026-03,Azure Monitor,235.95
+P103,2026-04,Virtual Machines,5041.71
+P103,2026-04,Storage,1066.51
+P103,2026-04,Networking,397.16
+P103,2026-04,Azure Monitor,252.78
+P103,2026-05,Virtual Machines,5218.24
+P103,2026-05,Storage,1133.94
+P103,2026-05,Networking,421.1
+P103,2026-05,Azure Monitor,248.96
+P103,2026-06,Virtual Machines,5210.59
+P103,2026-06,Storage,1124.23
+P103,2026-06,Networking,411.98
+P103,2026-06,Azure Monitor,261.2
+P103,2026-07,Virtual Machines,5539.89
+P103,2026-07,Storage,1131.28
+P103,2026-07,Networking,413.09
+P103,2026-07,Azure Monitor,276.1
+P103,2026-08,Virtual Machines,5210.66
+P103,2026-08,Storage,1156.46
+P103,2026-08,Networking,435.62
+P103,2026-08,Azure Monitor,274.91
+P103,2026-09,Virtual Machines,5678.62
+P103,2026-09,Storage,1278.57
+P103,2026-09,Networking,465.28
+P103,2026-09,Azure Monitor,267.95
+P103,2026-10,Virtual Machines,5755.83
+P103,2026-10,Storage,1228.13
+P103,2026-10,Networking,456.08
+P103,2026-10,Azure Monitor,273.94
+P103,2026-11,Virtual Machines,5493.87
+P103,2026-11,Storage,1270.31
+P103,2026-11,Networking,481.78
+P103,2026-11,Azure Monitor,301.75
+P104,2025-11,Virtual Machines,1821.0
+P104,2025-11,Storage,404.29
+P104,2025-11,Networking,140.38
+P104,2025-11,Azure SQL Database,599.5
+P104,2025-12,Virtual Machines,1771.73
+P104,2025-12,Storage,398.49
+P104,2025-12,Networking,147.05
+P104,2025-12,Azure SQL Database,671.81
+P104,2026-01,Virtual Machines,1822.59
+P104,2026-01,Storage,428.3
+P104,2026-01,Networking,156.21
+P104,2026-01,Azure SQL Database,664.02
+P104,2026-02,Virtual Machines,1876.17
+P104,2026-02,Storage,421.94
+P104,2026-02,Networking,155.74
+P104,2026-02,Azure SQL Database,659.21
+P104,2026-03,Virtual Machines,2049.79
+P104,2026-03,Storage,454.51
+P104,2026-03,Networking,164.62
+P104,2026-03,Azure SQL Database,660.14
+P104,2026-04,Virtual Machines,1941.73
+P104,2026-04,Storage,463.71
+P104,2026-04,Networking,166.14
+P104,2026-04,Azure SQL Database,727.76
+P104,2026-05,Virtual Machines,1980.57
+P104,2026-05,Storage,470.16
+P104,2026-05,Networking,167.51
+P104,2026-05,Azure SQL Database,733.85
+P104,2026-06,Virtual Machines,2180.37
+P104,2026-06,Storage,458.16
+P104,2026-06,Networking,165.45
+P104,2026-06,Azure SQL Database,730.01
+P104,2026-07,Virtual Machines,2189.36
+P104,2026-07,Storage,494.17
+P104,2026-07,Networking,165.53
+P104,2026-07,Azure SQL Database,723.94
+P104,2026-08,Virtual Machines,2246.2
+P104,2026-08,Storage,470.46
+P104,2026-08,Networking,172.49
+P104,2026-08,Azure SQL Database,738.34
+P104,2026-09,Virtual Machines,2250.84
+P104,2026-09,Storage,504.39
+P104,2026-09,Networking,182.92
+P104,2026-09,Azure SQL Database,761.24
+P104,2026-10,Virtual Machines,2395.96
+P104,2026-10,Storage,507.29
+P104,2026-10,Networking,182.08
+P104,2026-10,Azure SQL Database,819.29
+P104,2026-11,Virtual Machines,2347.79
+P104,2026-11,Storage,493.52
+P104,2026-11,Networking,193.49
+P104,2026-11,Azure SQL Database,796.24
+P105,2025-11,Virtual Machines,4423.16
+P105,2025-11,Storage,936.29
+P105,2025-11,Networking,352.19
+P105,2025-11,Azure Backup,411.62
+P105,2025-12,Virtual Machines,4370.34
+P105,2025-12,Storage,982.58
+P105,2025-12,Networking,356.06
+P105,2025-12,Azure Backup,451.29
+P105,2026-01,Virtual Machines,4266.76
+P105,2026-01,Storage,970.3
+P105,2026-01,Networking,344.74
+P105,2026-01,Azure Backup,447.02
+P105,2026-02,Virtual Machines,4495.71
+P105,2026-02,Storage,965.87
+P105,2026-02,Networking,347.43
+P105,2026-02,Azure Backup,452.34
+P105,2026-03,Virtual Machines,4443.57
+P105,2026-03,Storage,1043.17
+P105,2026-03,Networking,362.37
+P105,2026-03,Azure Backup,448.12
+P105,2026-04,Virtual Machines,4781.53
+P105,2026-04,Storage,1090.98
+P105,2026-04,Networking,382.18
+P105,2026-04,Azure Backup,459.06
+P105,2026-05,Virtual Machines,4839.62
+P105,2026-05,Storage,1087.96
+P105,2026-05,Networking,400.69
+P105,2026-05,Azure Backup,499.91
+P105,2026-06,Virtual Machines,4859.47
+P105,2026-06,Storage,1088.51
+P105,2026-06,Networking,393.74
+P105,2026-06,Azure Backup,497.74
+P105,2026-07,Virtual Machines,5107.82
+P105,2026-07,Storage,1114.87
+P105,2026-07,Networking,388.18
+P105,2026-07,Azure Backup,525.29
+P105,2026-08,Virtual Machines,5351.86
+P105,2026-08,Storage,1169.84
+P105,2026-08,Networking,425.16
+P105,2026-08,Azure Backup,545.09
+P105,2026-09,Virtual Machines,5244.21
+P105,2026-09,Storage,1108.26
+P105,2026-09,Networking,431.02
+P105,2026-09,Azure Backup,534.38
+P105,2026-10,Virtual Machines,5675.68
+P105,2026-10,Storage,1153.41
+P105,2026-10,Networking,420.73
+P105,2026-10,Azure Backup,553.32
+P105,2026-11,Virtual Machines,5503.17
+P105,2026-11,Storage,1158.8
+P105,2026-11,Networking,435.3
+P105,2026-11,Azure Backup,569.25
+P106,2025-11,Virtual Machines,2910.86
+P106,2025-11,Storage,632.06
+P106,2025-11,Networking,221.12
+P106,2025-11,Azure Backup,294.68
+P106,2025-11,Azure Monitor,143.38
+P106,2025-11,Azure Virtual Desktop,1093.9
+P106,2025-12,Virtual Machines,3064.63
+P106,2025-12,Storage,648.42
+P106,2025-12,Networking,223.71
+P106,2025-12,Azure Backup,304.15
+P106,2025-12,Azure Monitor,143.86
+P106,2025-12,Azure Virtual Desktop,1148.34
+P106,2026-01,Virtual Machines,2880.02
+P106,2026-01,Storage,679.71
+P106,2026-01,Networking,243.45
+P106,2026-01,Azure Backup,301.57
+P106,2026-01,Azure Monitor,158.1
+P106,2026-01,Azure Virtual Desktop,1172.74
+P106,2026-02,Virtual Machines,3080.43
+P106,2026-02,Storage,681.06
+P106,2026-02,Networking,247.94
+P106,2026-02,Azure Backup,306.33
+P106,2026-02,Azure Monitor,146.83
+P106,2026-02,Azure Virtual Desktop,1289.31
+P106,2026-03,Virtual Machines,3124.9
+P106,2026-03,Storage,690.39
+P106,2026-03,Networking,256.21
+P106,2026-03,Azure Backup,322.5
+P106,2026-03,Azure Monitor,159.15
+P106,2026-03,Azure Virtual Desktop,1254.67
+P106,2026-04,Virtual Machines,3341.29
+P106,2026-04,Storage,738.31
+P106,2026-04,Networking,267.08
+P106,2026-04,Azure Backup,331.63
+P106,2026-04,Azure Monitor,167.87
+P106,2026-04,Azure Virtual Desktop,1323.21
+P106,2026-05,Virtual Machines,3185.3
+P106,2026-05,Storage,690.54
+P106,2026-05,Networking,257.91
+P106,2026-05,Azure Backup,336.28
+P106,2026-05,Azure Monitor,161.66
+P106,2026-05,Azure Virtual Desktop,1381.04
+P106,2026-06,Virtual Machines,3270.55
+P106,2026-06,Storage,705.32
+P106,2026-06,Networking,260.46
+P106,2026-06,Azure Backup,325.41
+P106,2026-06,Azure Monitor,169.41
+P106,2026-06,Azure Virtual Desktop,1303.48
+P106,2026-07,Virtual Machines,3487.03
+P106,2026-07,Storage,728.8
+P106,2026-07,Networking,265.06
+P106,2026-07,Azure Backup,351.18
+P106,2026-07,Azure Monitor,167.12
+P106,2026-07,Azure Virtual Desktop,1310.73
+P106,2026-08,Virtual Machines,3415.95
+P106,2026-08,Storage,778.45
+P106,2026-08,Networking,273.98
+P106,2026-08,Azure Backup,349.05
+P106,2026-08,Azure Monitor,180.8
+P106,2026-08,Azure Virtual Desktop,1466.04
+P106,2026-09,Virtual Machines,3698.3
+P106,2026-09,Storage,781.06
+P106,2026-09,Networking,300.08
+P106,2026-09,Azure Backup,369.61
+P106,2026-09,Azure Monitor,182.67
+P106,2026-09,Azure Virtual Desktop,1489.65
+P106,2026-10,Virtual Machines,3686.14
+P106,2026-10,Storage,768.25
+P106,2026-10,Networking,289.83
+P106,2026-10,Azure Backup,377.01
+P106,2026-10,Azure Monitor,182.57
+P106,2026-10,Azure Virtual Desktop,1395.57
+P106,2026-11,Virtual Machines,3833.74
+P106,2026-11,Storage,800.58
+P106,2026-11,Networking,297.53
+P106,2026-11,Azure Backup,364.08
+P106,2026-11,Azure Monitor,192.54
+P106,2026-11,Azure Virtual Desktop,1460.41
+P107,2025-11,Virtual Machines,13902.64
+P107,2025-11,Storage,2838.29
+P107,2025-11,Networking,1102.76
+P107,2025-11,Azure Monitor,678.76
+P107,2025-12,Virtual Machines,13779.28
+P107,2025-12,Storage,3026.08
+P107,2025-12,Networking,1081.52
+P107,2025-12,Azure Monitor,698.78
+P107,2026-01,Virtual Machines,13943.36
+P107,2026-01,Storage,2963.26
+P107,2026-01,Networking,1083.68
+P107,2026-01,Azure Monitor,673.65
+P107,2026-02,Virtual Machines,13576.58
+P107,2026-02,Storage,3225.58
+P107,2026-02,Networking,1181.7
+P107,2026-02,Azure Monitor,746.68
+P107,2026-03,Virtual Machines,14391.03
+P107,2026-03,Storage,3323.86
+P107,2026-03,Networking,1132.02
+P107,2026-03,Azure Monitor,744.85
+P107,2026-04,Virtual Machines,14459.66
+P107,2026-04,Storage,3242.59
+P107,2026-04,Networking,1152.2
+P107,2026-04,Azure Monitor,736.89
+P107,2026-05,Virtual Machines,15498.97
+P107,2026-05,Storage,3287.47
+P107,2026-05,Networking,1251.9
+P107,2026-05,Azure Monitor,778.35
+P107,2026-06,Virtual Machines,14941.55
+P107,2026-06,Storage,3280.24
+P107,2026-06,Networking,1275.25
+P107,2026-06,Azure Monitor,764.67
+P107,2026-07,Virtual Machines,16442.43
+P107,2026-07,Storage,3603.89
+P107,2026-07,Networking,1302.7
+P107,2026-07,Azure Monitor,758.93
+P107,2026-08,Virtual Machines,16939.71
+P107,2026-08,Storage,3474.72
+P107,2026-08,Networking,1364.04
+P107,2026-08,Azure Monitor,834.82
+P107,2026-09,Virtual Machines,15966.1
+P107,2026-09,Storage,3477.19
+P107,2026-09,Networking,1289.1
+P107,2026-09,Azure Monitor,819.53
+P107,2026-10,Virtual Machines,17182.01
+P107,2026-10,Storage,3785.6
+P107,2026-10,Networking,1315.08
+P107,2026-10,Azure Monitor,818.13
+P107,2026-11,Virtual Machines,17052.67
+P107,2026-11,Storage,3959.59
+P107,2026-11,Networking,1417.95
+P107,2026-11,Azure Monitor,864.58
+P108,2025-11,Virtual Machines,4705.91
+P108,2025-11,Storage,973.29
+P108,2025-11,Networking,362.5
+P108,2025-11,Azure Backup,469.36
+P108,2025-11,Azure Monitor,237.74
+P108,2025-12,Virtual Machines,4601.26
+P108,2025-12,Storage,1050.46
+P108,2025-12,Networking,370.19
+P108,2025-12,Azure Backup,481.1
+P108,2025-12,Azure Monitor,243.95
+P108,2026-01,Virtual Machines,4755.93
+P108,2026-01,Storage,1109.14
+P108,2026-01,Networking,380.76
+P108,2026-01,Azure Backup,489.46
+P108,2026-01,Azure Monitor,249.23
+P108,2026-02,Virtual Machines,5086.0
+P108,2026-02,Storage,1034.07
+P108,2026-02,Networking,389.35
+P108,2026-02,Azure Backup,478.11
+P108,2026-02,Azure Monitor,243.48
+P108,2026-03,Virtual Machines,4820.62
+P108,2026-03,Storage,1147.14
+P108,2026-03,Networking,391.65
+P108,2026-03,Azure Backup,509.79
+P108,2026-03,Azure Monitor,254.41
+P108,2026-04,Virtual Machines,5355.44
+P108,2026-04,Storage,1152.54
+P108,2026-04,Networking,400.36
+P108,2026-04,Azure Backup,531.09
+P108,2026-04,Azure Monitor,248.38
+P108,2026-05,Virtual Machines,5189.49
+P108,2026-05,Storage,1135.22
+P108,2026-05,Networking,411.27
+P108,2026-05,Azure Backup,523.59
+P108,2026-05,Azure Monitor,272.26
+P108,2026-06,Virtual Machines,5538.91
+P108,2026-06,Storage,1216.57
+P108,2026-06,Networking,421.4
+P108,2026-06,Azure Backup,530.92
+P108,2026-06,Azure Monitor,265.0
+P108,2026-07,Virtual Machines,5727.66
+P108,2026-07,Storage,1274.84
+P108,2026-07,Networking,423.29
+P108,2026-07,Azure Backup,577.74
+P108,2026-07,Azure Monitor,287.59
+P108,2026-08,Virtual Machines,5744.6
+P108,2026-08,Storage,1275.18
+P108,2026-08,Networking,436.76
+P108,2026-08,Azure Backup,570.12
+P108,2026-08,Azure Monitor,295.37
+P108,2026-09,Virtual Machines,5987.66
+P108,2026-09,Storage,1212.67
+P108,2026-09,Networking,469.95
+P108,2026-09,Azure Backup,574.32
+P108,2026-09,Azure Monitor,299.31
+P108,2026-10,Virtual Machines,5894.59
+P108,2026-10,Storage,1241.55
+P108,2026-10,Networking,483.56
+P108,2026-10,Azure Backup,599.65
+P108,2026-10,Azure Monitor,279.55
+P108,2026-11,Virtual Machines,5766.62
+P108,2026-11,Storage,1333.64
+P108,2026-11,Networking,484.7
+P108,2026-11,Azure Backup,571.94
+P108,2026-11,Azure Monitor,312.53
+P109,2025-11,Virtual Machines,5590.29
+P109,2025-11,Storage,1231.41
+P109,2025-11,Networking,449.72
+P109,2025-11,Azure Monitor,273.38
+P109,2025-12,Virtual Machines,5626.17
+P109,2025-12,Storage,1227.04
+P109,2025-12,Networking,463.56
+P109,2025-12,Azure Monitor,282.38
+P109,2026-01,Virtual Machines,5883.53
+P109,2026-01,Storage,1286.19
+P109,2026-01,Networking,458.72
+P109,2026-01,Azure Monitor,306.39
+P109,2026-02,Virtual Machines,5854.8
+P109,2026-02,Storage,1284.88
+P109,2026-02,Networking,484.66
+P109,2026-02,Azure Monitor,315.55
+P109,2026-03,Virtual Machines,6447.95
+P109,2026-03,Storage,1315.56
+P109,2026-03,Networking,510.34
+P109,2026-03,Azure Monitor,308.11
+P109,2026-04,Virtual Machines,6169.29
+P109,2026-04,Storage,1389.42
+P109,2026-04,Networking,484.28
+P109,2026-04,Azure Monitor,319.03
+P109,2026-05,Virtual Machines,6719.84
+P109,2026-05,Storage,1469.38
+P109,2026-05,Networking,519.63
+P109,2026-05,Azure Monitor,308.61
+P109,2026-06,Virtual Machines,6377.45
+P109,2026-06,Storage,1379.96
+P109,2026-06,Networking,541.81
+P109,2026-06,Azure Monitor,329.95
+P109,2026-07,Virtual Machines,6827.57
+P109,2026-07,Storage,1502.56
+P109,2026-07,Networking,549.52
+P109,2026-07,Azure Monitor,353.48
+P109,2026-08,Virtual Machines,6804.52
+P109,2026-08,Storage,1530.42
+P109,2026-08,Networking,532.45
+P109,2026-08,Azure Monitor,333.19
+P109,2026-09,Virtual Machines,7344.54
+P109,2026-09,Storage,1530.81
+P109,2026-09,Networking,583.26
+P109,2026-09,Azure Monitor,356.3
+P109,2026-10,Virtual Machines,7314.36
+P109,2026-10,Storage,1600.32
+P109,2026-10,Networking,566.61
+P109,2026-10,Azure Monitor,350.05
+P109,2026-11,Virtual Machines,7100.2
+P109,2026-11,Storage,1632.71
+P109,2026-11,Networking,569.24
+P109,2026-11,Azure Monitor,381.63
+P110,2025-11,Virtual Machines,12327.7
+P110,2025-11,Storage,2824.04
+P110,2025-11,Networking,1032.81
+P110,2025-11,Azure Backup,1266.07
+P110,2025-11,Azure Monitor,630.23
+P110,2025-11,Azure SQL Database,4660.63
+P110,2025-11,Azure Virtual Desktop,5010.84
+P110,2025-12,Virtual Machines,12659.86
+P110,2025-12,Storage,2873.99
+P110,2025-12,Networking,1010.18
+P110,2025-12,Azure Backup,1254.08
+P110,2025-12,Azure Monitor,641.61
+P110,2025-12,Azure SQL Database,4390.06
+P110,2025-12,Azure Virtual Desktop,5156.1
+P110,2026-01,Virtual Machines,13429.06
+P110,2026-01,Storage,3026.87
+P110,2026-01,Networking,1066.65
+P110,2026-01,Azure Backup,1280.76
+P110,2026-01,Azure Monitor,683.36
+P110,2026-01,Azure SQL Database,4631.37
+P110,2026-01,Azure Virtual Desktop,5479.8
+P110,2026-02,Virtual Machines,13714.74
+P110,2026-02,Storage,2934.83
+P110,2026-02,Networking,1078.97
+P110,2026-02,Azure Backup,1367.96
+P110,2026-02,Azure Monitor,671.71
+P110,2026-02,Azure SQL Database,4597.7
+P110,2026-02,Azure Virtual Desktop,5417.05
+P110,2026-03,Virtual Machines,14442.19
+P110,2026-03,Storage,3160.54
+P110,2026-03,Networking,1163.0
+P110,2026-03,Azure Backup,1442.16
+P110,2026-03,Azure Monitor,693.79
+P110,2026-03,Azure SQL Database,4970.65
+P110,2026-03,Azure Virtual Desktop,5350.23
+P110,2026-04,Virtual Machines,14615.76
+P110,2026-04,Storage,3076.02
+P110,2026-04,Networking,1142.26
+P110,2026-04,Azure Backup,1399.11
+P110,2026-04,Azure Monitor,737.03
+P110,2026-04,Azure SQL Database,4974.55
+P110,2026-04,Azure Virtual Desktop,5888.08
+P110,2026-05,Virtual Machines,15042.52
+P110,2026-05,Storage,3181.35
+P110,2026-05,Networking,1152.44
+P110,2026-05,Azure Backup,1528.86
+P110,2026-05,Azure Monitor,761.41
+P110,2026-05,Azure SQL Database,4963.69
+P110,2026-05,Azure Virtual Desktop,5773.79
+P110,2026-06,Virtual Machines,15337.79
+P110,2026-06,Storage,3218.6
+P110,2026-06,Networking,1189.92
+P110,2026-06,Azure Backup,1564.47
+P110,2026-06,Azure Monitor,717.08
+P110,2026-06,Azure SQL Database,5115.76
+P110,2026-06,Azure Virtual Desktop,6080.0
+P110,2026-07,Virtual Machines,15954.97
+P110,2026-07,Storage,3349.67
+P110,2026-07,Networking,1257.27
+P110,2026-07,Azure Backup,1599.38
+P110,2026-07,Azure Monitor,750.6
+P110,2026-07,Azure SQL Database,5199.7
+P110,2026-07,Azure Virtual Desktop,5962.11
+P110,2026-08,Virtual Machines,15028.71
+P110,2026-08,Storage,3445.96
+P110,2026-08,Networking,1300.86
+P110,2026-08,Azure Backup,1512.46
+P110,2026-08,Azure Monitor,789.57
+P110,2026-08,Azure SQL Database,5473.03
+P110,2026-08,Azure Virtual Desktop,6527.07
+P110,2026-09,Virtual Machines,15894.32
+P110,2026-09,Storage,3641.18
+P110,2026-09,Networking,1304.82
+P110,2026-09,Azure Backup,1534.44
+P110,2026-09,Azure Monitor,819.61
+P110,2026-09,Azure SQL Database,5511.95
+P110,2026-09,Azure Virtual Desktop,6661.82
+P110,2026-10,Virtual Machines,16216.02
+P110,2026-10,Storage,3539.99
+P110,2026-10,Networking,1262.72
+P110,2026-10,Azure Backup,1586.39
+P110,2026-10,Azure Monitor,787.51
+P110,2026-10,Azure SQL Database,5491.01
+P110,2026-10,Azure Virtual Desktop,6640.21
+P110,2026-11,Virtual Machines,16708.62
+P110,2026-11,Storage,3675.56
+P110,2026-11,Networking,1354.8
+P110,2026-11,Azure Backup,1665.68
+P110,2026-11,Azure Monitor,862.61
+P110,2026-11,Azure SQL Database,5664.15
+P110,2026-11,Azure Virtual Desktop,6348.8
+P111,2025-11,Virtual Machines,6043.91
+P111,2025-11,Storage,1378.49
+P111,2025-11,Networking,472.65
+P111,2025-11,Azure Monitor,316.86
+P111,2025-12,Virtual Machines,6480.08
+P111,2025-12,Storage,1343.67
+P111,2025-12,Networking,512.22
+P111,2025-12,Azure Monitor,306.56
+P111,2026-01,Virtual Machines,6342.19
+P111,2026-01,Storage,1478.83
+P111,2026-01,Networking,513.86
+P111,2026-01,Azure Monitor,325.52
+P111,2026-02,Virtual Machines,6968.42
+P111,2026-02,Storage,1427.82
+P111,2026-02,Networking,542.35
+P111,2026-02,Azure Monitor,341.89
+P111,2026-03,Virtual Machines,6700.69
+P111,2026-03,Storage,1493.25
+P111,2026-03,Networking,559.85
+P111,2026-03,Azure Monitor,331.77
+P111,2026-04,Virtual Machines,7052.53
+P111,2026-04,Storage,1584.89
+P111,2026-04,Networking,542.5
+P111,2026-04,Azure Monitor,353.73
+P111,2026-05,Virtual Machines,6870.16
+P111,2026-05,Storage,1561.54
+P111,2026-05,Networking,577.55
+P111,2026-05,Azure Monitor,360.7
+P111,2026-06,Virtual Machines,7024.92
+P111,2026-06,Storage,1604.01
+P111,2026-06,Networking,580.35
+P111,2026-06,Azure Monitor,354.68
+P111,2026-07,Virtual Machines,7159.19
+P111,2026-07,Storage,1594.08
+P111,2026-07,Networking,566.59
+P111,2026-07,Azure Monitor,376.51
+P111,2026-08,Virtual Machines,7368.81
+P111,2026-08,Storage,1737.54
+P111,2026-08,Networking,614.43
+P111,2026-08,Azure Monitor,367.6
+P111,2026-09,Virtual Machines,8006.13
+P111,2026-09,Storage,1669.56
+P111,2026-09,Networking,641.21
+P111,2026-09,Azure Monitor,372.35
+P111,2026-10,Virtual Machines,7823.53
+P111,2026-10,Storage,1814.22
+P111,2026-10,Networking,618.31
+P111,2026-10,Azure Monitor,389.87
+P111,2026-11,Virtual Machines,8299.09
+P111,2026-11,Storage,1713.29
+P111,2026-11,Networking,665.75
+P111,2026-11,Azure Monitor,395.71
+P112,2025-11,Virtual Machines,2440.23
+P112,2025-11,Storage,553.55
+P112,2025-11,Networking,210.53
+P112,2025-11,Azure Backup,251.95
+P112,2025-11,Azure Site Recovery,197.5
+P112,2025-12,Virtual Machines,2466.54
+P112,2025-12,Storage,539.68
+P112,2025-12,Networking,192.62
+P112,2025-12,Azure Backup,243.42
+P112,2025-12,Azure Site Recovery,188.81
+P112,2026-01,Virtual Machines,2469.54
+P112,2026-01,Storage,545.71
+P112,2026-01,Networking,208.91
+P112,2026-01,Azure Backup,245.04
+P112,2026-01,Azure Site Recovery,198.92
+P112,2026-02,Virtual Machines,2519.43
+P112,2026-02,Storage,543.89
+P112,2026-02,Networking,208.51
+P112,2026-02,Azure Backup,257.59
+P112,2026-02,Azure Site Recovery,196.07
+P112,2026-03,Virtual Machines,2452.01
+P112,2026-03,Storage,563.26
+P112,2026-03,Networking,195.46
+P112,2026-03,Azure Backup,254.81
+P112,2026-03,Azure Site Recovery,196.6
+P112,2026-04,Virtual Machines,2591.46
+P112,2026-04,Storage,527.16
+P112,2026-04,Networking,193.54
+P112,2026-04,Azure Backup,246.47
+P112,2026-04,Azure Site Recovery,193.11
+P112,2026-05,Virtual Machines,2501.19
+P112,2026-05,Storage,535.27
+P112,2026-05,Networking,206.84
+P112,2026-05,Azure Backup,257.62
+P112,2026-05,Azure Site Recovery,196.48
+P112,2026-06,Virtual Machines,2397.13
+P112,2026-06,Storage,533.47
+P112,2026-06,Networking,199.98
+P112,2026-06,Azure Backup,240.36
+P112,2026-06,Azure Site Recovery,188.98
+P112,2026-07,Virtual Machines,2422.96
+P112,2026-07,Storage,545.97
+P112,2026-07,Networking,194.3
+P112,2026-07,Azure Backup,250.64
+P112,2026-07,Azure Site Recovery,191.35
+P112,2026-08,Virtual Machines,2487.66
+P112,2026-08,Storage,550.52
+P112,2026-08,Networking,207.18
+P112,2026-08,Azure Backup,259.97
+P112,2026-08,Azure Site Recovery,204.99
+P112,2026-09,Virtual Machines,2394.6
+P112,2026-09,Storage,538.23
+P112,2026-09,Networking,204.5
+P112,2026-09,Azure Backup,249.49
+P112,2026-09,Azure Site Recovery,210.51
+P112,2026-10,Virtual Machines,2422.57
+P112,2026-10,Storage,535.44
+P112,2026-10,Networking,199.52
+P112,2026-10,Azure Backup,252.54
+P112,2026-10,Azure Site Recovery,206.33
+P112,2026-11,Virtual Machines,2484.5
+P112,2026-11,Storage,526.09
+P112,2026-11,Networking,200.29
+P112,2026-11,Azure Backup,249.05
+P112,2026-11,Azure Site Recovery,202.45
+P113,2025-11,Virtual Machines,5306.07
+P113,2025-11,Storage,1122.66
+P113,2025-11,Networking,432.5
+P113,2025-11,Azure Monitor,274.48
+P113,2025-11,Azure SQL Database,1836.77
+P113,2025-12,Virtual Machines,5360.82
+P113,2025-12,Storage,1127.48
+P113,2025-12,Networking,442.87
+P113,2025-12,Azure Monitor,262.17
+P113,2025-12,Azure SQL Database,1866.68
+P113,2026-01,Virtual Machines,5555.6
+P113,2026-01,Storage,1219.63
+P113,2026-01,Networking,422.67
+P113,2026-01,Azure Monitor,277.01
+P113,2026-01,Azure SQL Database,1808.93
+P113,2026-02,Virtual Machines,5273.91
+P113,2026-02,Storage,1210.92
+P113,2026-02,Networking,434.23
+P113,2026-02,Azure Monitor,269.71
+P113,2026-02,Azure SQL Database,1916.19
+P113,2026-03,Virtual Machines,5237.09
+P113,2026-03,Storage,1112.63
+P113,2026-03,Networking,415.04
+P113,2026-03,Azure Monitor,255.41
+P113,2026-03,Azure SQL Database,1885.94
+P113,2026-04,Virtual Machines,5436.92
+P113,2026-04,Storage,1159.97
+P113,2026-04,Networking,415.38
+P113,2026-04,Azure Monitor,251.08
+P113,2026-04,Azure SQL Database,1817.34
+P113,2026-05,Virtual Machines,5123.3
+P113,2026-05,Storage,1224.42
+P113,2026-05,Networking,419.08
+P113,2026-05,Azure Monitor,263.88
+P113,2026-05,Azure SQL Database,1819.38
+P113,2026-06,Virtual Machines,5154.11
+P113,2026-06,Storage,1200.9
+P113,2026-06,Networking,403.69
+P113,2026-06,Azure Monitor,260.03
+P113,2026-06,Azure SQL Database,1863.19
+P113,2026-07,Virtual Machines,5201.52
+P113,2026-07,Storage,1162.94
+P113,2026-07,Networking,405.03
+P113,2026-07,Azure Monitor,259.62
+P113,2026-07,Azure SQL Database,1841.06
+P113,2026-08,Virtual Machines,5318.0
+P113,2026-08,Storage,1168.2
+P113,2026-08,Networking,435.03
+P113,2026-08,Azure Monitor,261.79
+P113,2026-08,Azure SQL Database,1883.79
+P113,2026-09,Virtual Machines,5295.47
+P113,2026-09,Storage,1156.01
+P113,2026-09,Networking,425.18
+P113,2026-09,Azure Monitor,271.52
+P113,2026-09,Azure SQL Database,1886.02
+P113,2026-10,Virtual Machines,5258.3
+P113,2026-10,Storage,1242.48
+P113,2026-10,Networking,429.81
+P113,2026-10,Azure Monitor,266.52
+P113,2026-10,Azure SQL Database,1882.33
+P113,2026-11,Virtual Machines,5632.96
+P113,2026-11,Storage,1221.54
+P113,2026-11,Networking,422.48
+P113,2026-11,Azure Monitor,259.14
+P113,2026-11,Azure SQL Database,1829.97
+P114,2025-11,Virtual Machines,2144.37
+P114,2025-11,Storage,511.42
+P114,2025-11,Networking,175.49
+P114,2025-12,Virtual Machines,2278.96
+P114,2025-12,Storage,526.79
+P114,2025-12,Networking,181.85
+P114,2026-01,Virtual Machines,2184.24
+P114,2026-01,Storage,515.17
+P114,2026-01,Networking,185.75
+P114,2026-02,Virtual Machines,2355.64
+P114,2026-02,Storage,488.93
+P114,2026-02,Networking,184.2
+P114,2026-03,Virtual Machines,2372.11
+P114,2026-03,Storage,503.29
+P114,2026-03,Networking,174.59
+P114,2026-04,Virtual Machines,2369.9
+P114,2026-04,Storage,499.19
+P114,2026-04,Networking,189.14
+P114,2026-05,Virtual Machines,2247.2
+P114,2026-05,Storage,494.39
+P114,2026-05,Networking,177.4
+P114,2026-06,Virtual Machines,2389.19
+P114,2026-06,Storage,507.1
+P114,2026-06,Networking,187.63
+P114,2026-07,Virtual Machines,2225.49
+P114,2026-07,Storage,500.06
+P114,2026-07,Networking,178.3
+P114,2026-08,Virtual Machines,2321.75
+P114,2026-08,Storage,474.38
+P114,2026-08,Networking,181.99
+P114,2026-09,Virtual Machines,2279.11
+P114,2026-09,Storage,500.39
+P114,2026-09,Networking,183.11
+P114,2026-10,Virtual Machines,2397.86
+P114,2026-10,Storage,485.48
+P114,2026-10,Networking,178.38
+P114,2026-11,Virtual Machines,2268.63
+P114,2026-11,Storage,519.02
+P114,2026-11,Networking,189.75
+P115,2025-11,Virtual Machines,1871.72
+P115,2025-11,Storage,391.32
+P115,2025-11,Networking,142.55
+P115,2025-11,Azure Monitor,92.77
+P115,2025-12,Virtual Machines,1834.3
+P115,2025-12,Storage,377.26
+P115,2025-12,Networking,148.54
+P115,2025-12,Azure Monitor,85.37
+P115,2026-01,Virtual Machines,1819.94
+P115,2026-01,Storage,396.85
+P115,2026-01,Networking,141.19
+P115,2026-01,Azure Monitor,87.19
+P115,2026-02,Virtual Machines,1784.67
+P115,2026-02,Storage,366.45
+P115,2026-02,Networking,133.79
+P115,2026-02,Azure Monitor,84.94
+P115,2026-03,Virtual Machines,1672.12
+P115,2026-03,Storage,400.23
+P115,2026-03,Networking,138.06
+P115,2026-03,Azure Monitor,89.41
+P115,2026-04,Virtual Machines,1838.48
+P115,2026-04,Storage,379.45
+P115,2026-04,Networking,136.76
+P115,2026-04,Azure Monitor,88.73
+P115,2026-05,Virtual Machines,1711.71
+P115,2026-05,Storage,382.12
+P115,2026-05,Networking,150.11
+P115,2026-05,Azure Monitor,86.52
+P115,2026-06,Virtual Machines,1841.49
+P115,2026-06,Storage,372.32
+P115,2026-06,Networking,142.6
+P115,2026-06,Azure Monitor,84.24
+P115,2026-07,Virtual Machines,1721.67
+P115,2026-07,Storage,374.8
+P115,2026-07,Networking,147.31
+P115,2026-07,Azure Monitor,85.66
+P115,2026-08,Virtual Machines,1856.88
+P115,2026-08,Storage,401.46
+P115,2026-08,Networking,147.62
+P115,2026-08,Azure Monitor,87.39
+P115,2026-09,Virtual Machines,1777.33
+P115,2026-09,Storage,381.92
+P115,2026-09,Networking,136.44
+P115,2026-09,Azure Monitor,89.85
+P115,2026-10,Virtual Machines,1759.17
+P115,2026-10,Storage,395.46
+P115,2026-10,Networking,140.5
+P115,2026-10,Azure Monitor,88.57
+P115,2026-11,Virtual Machines,1804.61
+P115,2026-11,Storage,395.33
+P115,2026-11,Networking,143.24
+P115,2026-11,Azure Monitor,87.64
+P116,2025-11,Virtual Machines,5114.6
+P116,2025-11,Storage,1144.4
+P116,2025-11,Networking,422.89
+P116,2025-11,Azure Monitor,272.32
+P116,2025-12,Virtual Machines,4963.71
+P116,2025-12,Storage,1175.87
+P116,2025-12,Networking,394.46
+P116,2025-12,Azure Monitor,269.09
+P116,2026-01,Virtual Machines,5461.36
+P116,2026-01,Storage,1143.54
+P116,2026-01,Networking,421.47
+P116,2026-01,Azure Monitor,269.13
+P116,2026-02,Virtual Machines,5301.97
+P116,2026-02,Storage,1171.79
+P116,2026-02,Networking,440.15
+P116,2026-02,Azure Monitor,260.86
+P116,2026-03,Virtual Machines,5432.37
+P116,2026-03,Storage,1196.39
+P116,2026-03,Networking,432.77
+P116,2026-03,Azure Monitor,257.81
+P116,2026-04,Virtual Machines,5038.53
+P116,2026-04,Storage,1192.53
+P116,2026-04,Networking,400.74
+P116,2026-04,Azure Monitor,254.0
+P116,2026-05,Virtual Machines,5156.71
+P116,2026-05,Storage,1195.81
+P116,2026-05,Networking,396.51
+P116,2026-05,Azure Monitor,252.52
+P116,2026-06,Virtual Machines,5335.67
+P116,2026-06,Storage,1134.17
+P116,2026-06,Networking,404.79
+P116,2026-06,Azure Monitor,266.53
+P116,2026-07,Virtual Machines,5184.2
+P116,2026-07,Storage,1128.49
+P116,2026-07,Networking,425.13
+P116,2026-07,Azure Monitor,279.85
+P116,2026-08,Virtual Machines,4998.58
+P116,2026-08,Storage,1157.59
+P116,2026-08,Networking,425.75
+P116,2026-08,Azure Monitor,258.07
+P116,2026-09,Virtual Machines,5209.6
+P116,2026-09,Storage,1094.66
+P116,2026-09,Networking,396.99
+P116,2026-09,Azure Monitor,247.68
+P116,2026-10,Virtual Machines,5158.2
+P116,2026-10,Storage,1178.81
+P116,2026-10,Networking,443.53
+P116,2026-10,Azure Monitor,260.54
+P116,2026-11,Virtual Machines,5410.45
+P116,2026-11,Storage,1163.8
+P116,2026-11,Networking,407.63
+P116,2026-11,Azure Monitor,263.77
+P117,2025-11,Virtual Machines,6058.76
+P117,2025-11,Storage,1345.43
+P117,2025-11,Networking,461.9
+P117,2025-11,Azure Backup,573.89
+P117,2025-11,Azure SQL Database,2021.77
+P117,2025-12,Virtual Machines,6095.52
+P117,2025-12,Storage,1291.69
+P117,2025-12,Networking,488.36
+P117,2025-12,Azure Backup,604.6
+P117,2025-12,Azure SQL Database,2161.85
+P117,2026-01,Virtual Machines,6228.8
+P117,2026-01,Storage,1318.35
+P117,2026-01,Networking,465.07
+P117,2026-01,Azure Backup,622.63
+P117,2026-01,Azure SQL Database,2043.24
+P117,2026-02,Virtual Machines,6007.04
+P117,2026-02,Storage,1380.65
+P117,2026-02,Networking,511.32
+P117,2026-02,Azure Backup,638.14
+P117,2026-02,Azure SQL Database,2097.57
+P117,2026-03,Virtual Machines,6284.62
+P117,2026-03,Storage,1345.89
+P117,2026-03,Networking,497.98
+P117,2026-03,Azure Backup,576.43
+P117,2026-03,Azure SQL Database,2134.91
+P117,2026-04,Virtual Machines,6009.39
+P117,2026-04,Storage,1248.34
+P117,2026-04,Networking,476.54
+P117,2026-04,Azure Backup,580.7
+P117,2026-04,Azure SQL Database,2091.27
+P117,2026-05,Virtual Machines,6075.93
+P117,2026-05,Storage,1396.48
+P117,2026-05,Networking,501.81
+P117,2026-05,Azure Backup,597.07
+P117,2026-05,Azure SQL Database,2077.77
+P117,2026-06,Virtual Machines,6177.46
+P117,2026-06,Storage,1361.23
+P117,2026-06,Networking,502.96
+P117,2026-06,Azure Backup,623.21
+P117,2026-06,Azure SQL Database,2029.23
+P117,2026-07,Virtual Machines,5833.38
+P117,2026-07,Storage,1369.81
+P117,2026-07,Networking,460.07
+P117,2026-07,Azure Backup,618.73
+P117,2026-07,Azure SQL Database,2048.42
+P117,2026-08,Virtual Machines,5891.4
+P117,2026-08,Storage,1278.85
+P117,2026-08,Networking,470.3
+P117,2026-08,Azure Backup,599.13
+P117,2026-08,Azure SQL Database,2108.9
+P117,2026-09,Virtual Machines,5985.98
+P117,2026-09,Storage,1251.35
+P117,2026-09,Networking,467.52
+P117,2026-09,Azure Backup,618.38
+P117,2026-09,Azure SQL Database,2139.58
+P117,2026-10,Virtual Machines,6177.41
+P117,2026-10,Storage,1361.22
+P117,2026-10,Networking,482.5
+P117,2026-10,Azure Backup,595.74
+P117,2026-10,Azure SQL Database,2192.12
+P117,2026-11,Virtual Machines,5779.88
+P117,2026-11,Storage,1293.62
+P117,2026-11,Networking,497.0
+P117,2026-11,Azure Backup,627.43
+P117,2026-11,Azure SQL Database,2145.58
+P118,2025-11,Virtual Machines,2610.13
+P118,2025-11,Storage,571.73
+P118,2025-11,Networking,212.03
+P118,2025-11,Azure Backup,257.47
+P118,2025-11,Azure Monitor,122.57
+P118,2025-11,Azure SQL Database,919.23
+P118,2025-12,Virtual Machines,2704.43
+P118,2025-12,Storage,570.83
+P118,2025-12,Networking,203.53
+P118,2025-12,Azure Backup,257.49
+P118,2025-12,Azure Monitor,130.28
+P118,2025-12,Azure SQL Database,924.36
+P118,2026-01,Virtual Machines,2689.34
+P118,2026-01,Storage,573.04
+P118,2026-01,Networking,201.51
+P118,2026-01,Azure Backup,268.86
+P118,2026-01,Azure Monitor,132.51
+P118,2026-01,Azure SQL Database,877.34
+P118,2026-02,Virtual Machines,2668.19
+P118,2026-02,Storage,571.46
+P118,2026-02,Networking,198.42
+P118,2026-02,Azure Backup,267.2
+P118,2026-02,Azure Monitor,131.86
+P118,2026-02,Azure SQL Database,874.88
+P118,2026-03,Virtual Machines,2696.42
+P118,2026-03,Storage,576.73
+P118,2026-03,Networking,217.47
+P118,2026-03,Azure Backup,261.17
+P118,2026-03,Azure Monitor,123.74
+P118,2026-03,Azure SQL Database,925.15
+P118,2026-04,Virtual Machines,2724.76
+P118,2026-04,Storage,590.18
+P118,2026-04,Networking,218.52
+P118,2026-04,Azure Backup,269.52
+P118,2026-04,Azure Monitor,130.45
+P118,2026-04,Azure SQL Database,875.3
+P118,2026-05,Virtual Machines,2432.59
+P118,2026-05,Storage,584.28
+P118,2026-05,Networking,210.06
+P118,2026-05,Azure Backup,265.09
+P118,2026-05,Azure Monitor,130.9
+P118,2026-05,Azure SQL Database,887.45
+P118,2026-06,Virtual Machines,2465.53
+P118,2026-06,Storage,550.09
+P118,2026-06,Networking,205.0
+P118,2026-06,Azure Backup,247.28
+P118,2026-06,Azure Monitor,127.08
+P118,2026-06,Azure SQL Database,907.63
+P118,2026-07,Virtual Machines,2464.71
+P118,2026-07,Storage,537.08
+P118,2026-07,Networking,202.87
+P118,2026-07,Azure Backup,263.26
+P118,2026-07,Azure Monitor,126.67
+P118,2026-07,Azure SQL Database,909.59
+P118,2026-08,Virtual Machines,2683.19
+P118,2026-08,Storage,589.85
+P118,2026-08,Networking,208.34
+P118,2026-08,Azure Backup,248.59
+P118,2026-08,Azure Monitor,125.89
+P118,2026-08,Azure SQL Database,891.21
+P118,2026-09,Virtual Machines,2590.29
+P118,2026-09,Storage,564.17
+P118,2026-09,Networking,200.85
+P118,2026-09,Azure Backup,247.97
+P118,2026-09,Azure Monitor,131.3
+P118,2026-09,Azure SQL Database,942.21
+P118,2026-10,Virtual Machines,2509.08
+P118,2026-10,Storage,583.74
+P118,2026-10,Networking,214.44
+P118,2026-10,Azure Backup,261.24
+P118,2026-10,Azure Monitor,131.87
+P118,2026-10,Azure SQL Database,943.89
+P118,2026-11,Virtual Machines,2632.9
+P118,2026-11,Storage,548.73
+P118,2026-11,Networking,213.3
+P118,2026-11,Azure Backup,259.79
+P118,2026-11,Azure Monitor,124.99
+P118,2026-11,Azure SQL Database,914.1
+P119,2025-11,Virtual Machines,2166.42
+P119,2025-11,Storage,465.93
+P119,2025-11,Networking,172.8
+P119,2025-11,Azure Backup,215.48
+P119,2025-11,Azure Monitor,103.56
+P119,2025-11,Azure SQL Database,702.68
+P119,2025-11,Azure Virtual Desktop,848.1
+P119,2025-12,Virtual Machines,1943.71
+P119,2025-12,Storage,441.21
+P119,2025-12,Networking,166.37
+P119,2025-12,Azure Backup,205.81
+P119,2025-12,Azure Monitor,100.65
+P119,2025-12,Azure SQL Database,684.28
+P119,2025-12,Azure Virtual Desktop,785.81
+P119,2026-01,Virtual Machines,2061.38
+P119,2026-01,Storage,455.7
+P119,2026-01,Networking,169.01
+P119,2026-01,Azure Backup,207.77
+P119,2026-01,Azure Monitor,106.92
+P119,2026-01,Azure SQL Database,752.2
+P119,2026-01,Azure Virtual Desktop,826.6
+P119,2026-02,Virtual Machines,2043.67
+P119,2026-02,Storage,438.17
+P119,2026-02,Networking,158.12
+P119,2026-02,Azure Backup,208.78
+P119,2026-02,Azure Monitor,101.54
+P119,2026-02,Azure SQL Database,680.84
+P119,2026-02,Azure Virtual Desktop,808.38
+P119,2026-03,Virtual Machines,1950.03
+P119,2026-03,Storage,427.29
+P119,2026-03,Networking,165.03
+P119,2026-03,Azure Backup,210.19
+P119,2026-03,Azure Monitor,105.44
+P119,2026-03,Azure SQL Database,720.8
+P119,2026-03,Azure Virtual Desktop,793.47
+P119,2026-04,Virtual Machines,2017.98
+P119,2026-04,Storage,442.2
+P119,2026-04,Networking,162.42
+P119,2026-04,Azure Backup,199.03
+P119,2026-04,Azure Monitor,99.27
+P119,2026-04,Azure SQL Database,758.11
+P119,2026-04,Azure Virtual Desktop,791.91
+P119,2026-05,Virtual Machines,2133.16
+P119,2026-05,Storage,471.61
+P119,2026-05,Networking,160.93
+P119,2026-05,Azure Backup,213.08
+P119,2026-05,Azure Monitor,101.51
+P119,2026-05,Azure SQL Database,733.14
+P119,2026-05,Azure Virtual Desktop,833.32
+P119,2026-06,Virtual Machines,2003.91
+P119,2026-06,Storage,436.59
+P119,2026-06,Networking,168.39
+P119,2026-06,Azure Backup,209.26
+P119,2026-06,Azure Monitor,105.92
+P119,2026-06,Azure SQL Database,700.35
+P119,2026-06,Azure Virtual Desktop,824.14
+P119,2026-07,Virtual Machines,2090.88
+P119,2026-07,Storage,447.43
+P119,2026-07,Networking,157.6
+P119,2026-07,Azure Backup,197.74
+P119,2026-07,Azure Monitor,107.65
+P119,2026-07,Azure SQL Database,708.75
+P119,2026-07,Azure Virtual Desktop,793.19
+P119,2026-08,Virtual Machines,1978.34
+P119,2026-08,Storage,450.13
+P119,2026-08,Networking,155.63
+P119,2026-08,Azure Backup,204.54
+P119,2026-08,Azure Monitor,103.35
+P119,2026-08,Azure SQL Database,715.59
+P119,2026-08,Azure Virtual Desktop,822.77
+P119,2026-09,Virtual Machines,2010.97
+P119,2026-09,Storage,458.38
+P119,2026-09,Networking,159.15
+P119,2026-09,Azure Backup,209.94
+P119,2026-09,Azure Monitor,98.5
+P119,2026-09,Azure SQL Database,710.0
+P119,2026-09,Azure Virtual Desktop,845.53
+P119,2026-10,Virtual Machines,2021.4
+P119,2026-10,Storage,448.8
+P119,2026-10,Networking,161.81
+P119,2026-10,Azure Backup,211.97
+P119,2026-10,Azure Monitor,101.99
+P119,2026-10,Azure SQL Database,748.13
+P119,2026-10,Azure Virtual Desktop,843.28
+P119,2026-11,Virtual Machines,2087.83
+P119,2026-11,Storage,447.94
+P119,2026-11,Networking,169.64
+P119,2026-11,Azure Backup,206.81
+P119,2026-11,Azure Monitor,99.4
+P119,2026-11,Azure SQL Database,724.88
+P119,2026-11,Azure Virtual Desktop,806.49
+P120,2025-11,Virtual Machines,3035.48
+P120,2025-11,Storage,704.51
+P120,2025-11,Networking,264.35
+P120,2025-11,Azure Backup,324.51
+P120,2025-11,Azure Site Recovery,260.83
+P120,2025-11,Azure SQL Database,1067.19
+P120,2025-12,Virtual Machines,3039.11
+P120,2025-12,Storage,677.05
+P120,2025-12,Networking,259.03
+P120,2025-12,Azure Backup,327.28
+P120,2025-12,Azure Site Recovery,243.57
+P120,2025-12,Azure SQL Database,1098.04
+P120,2026-01,Virtual Machines,3300.78
+P120,2026-01,Storage,689.97
+P120,2026-01,Networking,242.53
+P120,2026-01,Azure Backup,302.57
+P120,2026-01,Azure Site Recovery,243.23
+P120,2026-01,Azure SQL Database,1100.59
+P120,2026-02,Virtual Machines,3146.76
+P120,2026-02,Storage,658.39
+P120,2026-02,Networking,235.68
+P120,2026-02,Azure Backup,315.53
+P120,2026-02,Azure Site Recovery,246.07
+P120,2026-02,Azure SQL Database,1108.18
+P120,2026-03,Virtual Machines,3110.95
+P120,2026-03,Storage,662.86
+P120,2026-03,Networking,260.76
+P120,2026-03,Azure Backup,320.47
+P120,2026-03,Azure Site Recovery,245.85
+P120,2026-03,Azure SQL Database,1055.83
+P120,2026-04,Virtual Machines,3290.5
+P120,2026-04,Storage,710.92
+P120,2026-04,Networking,263.05
+P120,2026-04,Azure Backup,331.05
+P120,2026-04,Azure Site Recovery,242.96
+P120,2026-04,Azure SQL Database,1069.32
+P120,2026-05,Virtual Machines,3012.47
+P120,2026-05,Storage,688.44
+P120,2026-05,Networking,258.66
+P120,2026-05,Azure Backup,305.93
+P120,2026-05,Azure Site Recovery,258.71
+P120,2026-05,Azure SQL Database,1070.07
+P120,2026-06,Virtual Machines,3043.5
+P120,2026-06,Storage,672.57
+P120,2026-06,Networking,242.72
+P120,2026-06,Azure Backup,320.35
+P120,2026-06,Azure Site Recovery,242.12
+P120,2026-06,Azure SQL Database,1133.96
+P120,2026-07,Virtual Machines,3254.81
+P120,2026-07,Storage,680.29
+P120,2026-07,Networking,258.61
+P120,2026-07,Azure Backup,320.71
+P120,2026-07,Azure Site Recovery,247.11
+P120,2026-07,Azure SQL Database,1125.43
+P120,2026-08,Virtual Machines,3180.36
+P120,2026-08,Storage,688.14
+P120,2026-08,Networking,243.36
+P120,2026-08,Azure Backup,315.82
+P120,2026-08,Azure Site Recovery,252.55
+P120,2026-08,Azure SQL Database,1095.38
+P120,2026-09,Virtual Machines,3093.96
+P120,2026-09,Storage,732.73
+P120,2026-09,Networking,257.43
+P120,2026-09,Azure Backup,307.07
+P120,2026-09,Azure Site Recovery,257.54
+P120,2026-09,Azure SQL Database,1084.75
+P120,2026-10,Virtual Machines,3131.58
+P120,2026-10,Storage,709.16
+P120,2026-10,Networking,261.32
+P120,2026-10,Azure Backup,300.36
+P120,2026-10,Azure Site Recovery,260.5
+P120,2026-10,Azure SQL Database,1146.33
+P120,2026-11,Virtual Machines,2965.14
+P120,2026-11,Storage,678.39
+P120,2026-11,Networking,235.99
+P120,2026-11,Azure Backup,297.86
+P120,2026-11,Azure Site Recovery,247.84
+P120,2026-11,Azure SQL Database,1051.65
+P121,2025-11,Virtual Machines,11516.43
+P121,2025-11,Storage,2377.68
+P121,2025-11,Networking,874.98
+P121,2025-11,Azure Backup,1082.72
+P121,2025-11,Azure Monitor,543.61
+P121,2025-12,Virtual Machines,10726.13
+P121,2025-12,Storage,2358.63
+P121,2025-12,Networking,885.98
+P121,2025-12,Azure Backup,1105.79
+P121,2025-12,Azure Monitor,531.4
+P121,2026-01,Virtual Machines,10198.58
+P121,2026-01,Storage,2345.52
+P121,2026-01,Networking,832.19
+P121,2026-01,Azure Backup,1011.35
+P121,2026-01,Azure Monitor,533.02
+P121,2026-02,Virtual Machines,10435.83
+P121,2026-02,Storage,2283.86
+P121,2026-02,Networking,807.84
+P121,2026-02,Azure Backup,991.17
+P121,2026-02,Azure Monitor,526.75
+P121,2026-03,Virtual Machines,9665.54
+P121,2026-03,Storage,2180.76
+P121,2026-03,Networking,758.34
+P121,2026-03,Azure Backup,952.45
+P121,2026-03,Azure Monitor,509.57
+P121,2026-04,Virtual Machines,9784.73
+P121,2026-04,Storage,2140.42
+P121,2026-04,Networking,763.77
+P121,2026-04,Azure Backup,972.24
+P121,2026-04,Azure Monitor,483.25
+P121,2026-05,Virtual Machines,8661.98
+P121,2026-05,Storage,1950.93
+P121,2026-05,Networking,762.85
+P121,2026-05,Azure Backup,948.37
+P121,2026-05,Azure Monitor,460.44
+P121,2026-06,Virtual Machines,9076.61
+P121,2026-06,Storage,1963.99
+P121,2026-06,Networking,733.39
+P121,2026-06,Azure Backup,874.08
+P121,2026-06,Azure Monitor,458.49
+P121,2026-07,Virtual Machines,8217.92
+P121,2026-07,Storage,1826.94
+P121,2026-07,Networking,650.39
+P121,2026-07,Azure Backup,848.94
+P121,2026-07,Azure Monitor,428.13
+P121,2026-08,Virtual Machines,7713.32
+P121,2026-08,Storage,1707.12
+P121,2026-08,Networking,646.27
+P121,2026-08,Azure Backup,801.31
+P121,2026-08,Azure Monitor,385.83
+P121,2026-09,Virtual Machines,8151.16
+P121,2026-09,Storage,1694.1
+P121,2026-09,Networking,624.73
+P121,2026-09,Azure Backup,750.21
+P121,2026-09,Azure Monitor,370.55
+P121,2026-10,Virtual Machines,7335.27
+P121,2026-10,Storage,1591.18
+P121,2026-10,Networking,619.15
+P121,2026-10,Azure Backup,779.29
+P121,2026-10,Azure Monitor,356.84
+P121,2026-11,Virtual Machines,7221.12
+P121,2026-11,Storage,1561.98
+P121,2026-11,Networking,595.11
+P121,2026-11,Azure Backup,739.64
+P121,2026-11,Azure Monitor,349.49
+P122,2025-11,Virtual Machines,10853.94
+P122,2025-11,Storage,2420.71
+P122,2025-11,Networking,874.21
+P122,2025-11,Azure Backup,1107.94
+P122,2025-11,Azure Monitor,537.78
+P122,2025-11,Azure Virtual Desktop,4509.44
+P122,2025-12,Virtual Machines,10507.5
+P122,2025-12,Storage,2326.84
+P122,2025-12,Networking,865.8
+P122,2025-12,Azure Backup,1027.24
+P122,2025-12,Azure Monitor,513.7
+P122,2025-12,Azure Virtual Desktop,4200.55
+P122,2026-01,Virtual Machines,9721.56
+P122,2026-01,Storage,2239.78
+P122,2026-01,Networking,848.31
+P122,2026-01,Azure Backup,1054.94
+P122,2026-01,Azure Monitor,510.91
+P122,2026-01,Azure Virtual Desktop,4152.66
+P122,2026-02,Virtual Machines,9430.85
+P122,2026-02,Storage,2237.56
+P122,2026-02,Networking,791.32
+P122,2026-02,Azure Backup,996.19
+P122,2026-02,Azure Monitor,498.21
+P122,2026-02,Azure Virtual Desktop,4128.31
+P122,2026-03,Virtual Machines,9595.16
+P122,2026-03,Storage,2145.33
+P122,2026-03,Networking,776.49
+P122,2026-03,Azure Backup,991.91
+P122,2026-03,Azure Monitor,454.54
+P122,2026-03,Azure Virtual Desktop,3924.23
+P122,2026-04,Virtual Machines,9035.29
+P122,2026-04,Storage,1994.86
+P122,2026-04,Networking,758.42
+P122,2026-04,Azure Backup,956.12
+P122,2026-04,Azure Monitor,462.66
+P122,2026-04,Azure Virtual Desktop,3701.83
+P122,2026-05,Virtual Machines,8457.89
+P122,2026-05,Storage,1928.17
+P122,2026-05,Networking,706.86
+P122,2026-05,Azure Backup,847.76
+P122,2026-05,Azure Monitor,435.43
+P122,2026-05,Azure Virtual Desktop,3473.17
+P122,2026-06,Virtual Machines,8287.63
+P122,2026-06,Storage,1857.46
+P122,2026-06,Networking,695.33
+P122,2026-06,Azure Backup,885.41
+P122,2026-06,Azure Monitor,419.94
+P122,2026-06,Azure Virtual Desktop,3519.47
+P122,2026-07,Virtual Machines,7901.95
+P122,2026-07,Storage,1756.0
+P122,2026-07,Networking,683.16
+P122,2026-07,Azure Backup,793.31
+P122,2026-07,Azure Monitor,416.65
+P122,2026-07,Azure Virtual Desktop,3319.18
+P122,2026-08,Virtual Machines,8122.37
+P122,2026-08,Storage,1794.0
+P122,2026-08,Networking,609.33
+P122,2026-08,Azure Backup,808.02
+P122,2026-08,Azure Monitor,410.87
+P122,2026-08,Azure Virtual Desktop,3213.93
+P122,2026-09,Virtual Machines,7262.71
+P122,2026-09,Storage,1661.7
+P122,2026-09,Networking,634.7
+P122,2026-09,Azure Backup,742.96
+P122,2026-09,Azure Monitor,373.09
+P122,2026-09,Azure Virtual Desktop,2969.47
+P122,2026-10,Virtual Machines,7204.52
+P122,2026-10,Storage,1596.82
+P122,2026-10,Networking,566.25
+P122,2026-10,Azure Backup,725.44
+P122,2026-10,Azure Monitor,378.3
+P122,2026-10,Azure Virtual Desktop,2857.91
+P122,2026-11,Virtual Machines,7218.31
+P122,2026-11,Storage,1556.45
+P122,2026-11,Networking,570.55
+P122,2026-11,Azure Backup,721.78
+P122,2026-11,Azure Monitor,363.23
+P122,2026-11,Azure Virtual Desktop,2717.52
+P123,2025-11,Virtual Machines,12249.4
+P123,2025-11,Storage,2690.78
+P123,2025-11,Networking,912.38
+P123,2025-11,Azure SQL Database,4157.98
+P123,2025-12,Virtual Machines,11227.54
+P123,2025-12,Storage,2467.62
+P123,2025-12,Networking,960.88
+P123,2025-12,Azure SQL Database,4126.27
+P123,2026-01,Virtual Machines,11073.42
+P123,2026-01,Storage,2455.55
+P123,2026-01,Networking,884.09
+P123,2026-01,Azure SQL Database,4122.82
+P123,2026-02,Virtual Machines,10473.78
+P123,2026-02,Storage,2476.42
+P123,2026-02,Networking,858.46
+P123,2026-02,Azure SQL Database,3823.51
+P123,2026-03,Virtual Machines,10214.81
+P123,2026-03,Storage,2400.37
+P123,2026-03,Networking,870.96
+P123,2026-03,Azure SQL Database,3533.58
+P123,2026-04,Virtual Machines,10002.13
+P123,2026-04,Storage,2328.11
+P123,2026-04,Networking,798.02
+P123,2026-04,Azure SQL Database,3457.99
+P123,2026-05,Virtual Machines,9789.93
+P123,2026-05,Storage,2229.88
+P123,2026-05,Networking,775.87
+P123,2026-05,Azure SQL Database,3600.31
+P123,2026-06,Virtual Machines,9259.69
+P123,2026-06,Storage,1989.16
+P123,2026-06,Networking,738.73
+P123,2026-06,Azure SQL Database,3460.88
+P123,2026-07,Virtual Machines,9374.51
+P123,2026-07,Storage,1928.23
+P123,2026-07,Networking,747.81
+P123,2026-07,Azure SQL Database,3309.57
+P123,2026-08,Virtual Machines,9055.31
+P123,2026-08,Storage,1932.4
+P123,2026-08,Networking,730.59
+P123,2026-08,Azure SQL Database,3090.02
+P123,2026-09,Virtual Machines,8544.9
+P123,2026-09,Storage,1880.55
+P123,2026-09,Networking,687.88
+P123,2026-09,Azure SQL Database,3066.44
+P123,2026-10,Virtual Machines,8139.01
+P123,2026-10,Storage,1776.85
+P123,2026-10,Networking,613.15
+P123,2026-10,Azure SQL Database,2705.76
+P123,2026-11,Virtual Machines,7798.8
+P123,2026-11,Storage,1637.01
+P123,2026-11,Networking,583.33
+P123,2026-11,Azure SQL Database,2753.62
+P124,2025-11,Virtual Machines,5746.97
+P124,2025-11,Storage,1246.22
+P124,2025-11,Networking,479.52
+P124,2025-11,Azure Monitor,306.77
+P124,2025-11,Azure Site Recovery,492.76
+P124,2025-11,Azure SQL Database,2036.86
+P124,2025-12,Virtual Machines,5743.55
+P124,2025-12,Storage,1273.12
+P124,2025-12,Networking,468.79
+P124,2025-12,Azure Monitor,284.5
+P124,2025-12,Azure Site Recovery,436.29
+P124,2025-12,Azure SQL Database,1968.25
+P124,2026-01,Virtual Machines,5652.9
+P124,2026-01,Storage,1278.57
+P124,2026-01,Networking,447.35
+P124,2026-01,Azure Monitor,282.89
+P124,2026-01,Azure Site Recovery,447.2
+P124,2026-01,Azure SQL Database,2034.88
+P124,2026-02,Virtual Machines,5412.77
+P124,2026-02,Storage,1162.61
+P124,2026-02,Networking,428.16
+P124,2026-02,Azure Monitor,261.13
+P124,2026-02,Azure Site Recovery,442.07
+P124,2026-02,Azure SQL Database,1849.67
+P124,2026-03,Virtual Machines,5382.35
+P124,2026-03,Storage,1088.27
+P124,2026-03,Networking,402.75
+P124,2026-03,Azure Monitor,270.99
+P124,2026-03,Azure Site Recovery,422.71
+P124,2026-03,Azure SQL Database,1764.72
+P124,2026-04,Virtual Machines,5106.87
+P124,2026-04,Storage,1141.16
+P124,2026-04,Networking,421.59
+P124,2026-04,Azure Monitor,262.1
+P124,2026-04,Azure Site Recovery,411.71
+P124,2026-04,Azure SQL Database,1684.0
+P124,2026-05,Virtual Machines,4812.66
+P124,2026-05,Storage,1068.83
+P124,2026-05,Networking,368.98
+P124,2026-05,Azure Monitor,230.37
+P124,2026-05,Azure Site Recovery,388.13
+P124,2026-05,Azure SQL Database,1719.7
+P124,2026-06,Virtual Machines,4883.62
+P124,2026-06,Storage,982.15
+P124,2026-06,Networking,387.26
+P124,2026-06,Azure Monitor,243.37
+P124,2026-06,Azure Site Recovery,357.9
+P124,2026-06,Azure SQL Database,1686.67
+P124,2026-07,Virtual Machines,4459.18
+P124,2026-07,Storage,981.27
+P124,2026-07,Networking,360.78
+P124,2026-07,Azure Monitor,234.01
+P124,2026-07,Azure Site Recovery,368.34
+P124,2026-07,Azure SQL Database,1566.73
+P124,2026-08,Virtual Machines,4171.62
+P124,2026-08,Storage,952.95
+P124,2026-08,Networking,357.34
+P124,2026-08,Azure Monitor,218.46
+P124,2026-08,Azure Site Recovery,348.31
+P124,2026-08,Azure SQL Database,1501.74
+P124,2026-09,Virtual Machines,4279.52
+P124,2026-09,Storage,911.13
+P124,2026-09,Networking,336.09
+P124,2026-09,Azure Monitor,213.04
+P124,2026-09,Azure Site Recovery,322.69
+P124,2026-09,Azure SQL Database,1465.64
+P124,2026-10,Virtual Machines,4061.59
+P124,2026-10,Storage,853.59
+P124,2026-10,Networking,331.2
+P124,2026-10,Azure Monitor,201.66
+P124,2026-10,Azure Site Recovery,317.45
+P124,2026-10,Azure SQL Database,1394.48
+P124,2026-11,Virtual Machines,3691.95
+P124,2026-11,Storage,792.01
+P124,2026-11,Networking,300.95
+P124,2026-11,Azure Monitor,185.1
+P124,2026-11,Azure Site Recovery,301.5
+P124,2026-11,Azure SQL Database,1284.66
+P125,2025-11,Virtual Machines,6959.63
+P125,2025-11,Storage,1515.8
+P125,2025-11,Networking,597.47
+P125,2025-11,Azure Backup,717.49
+P125,2025-11,Azure Monitor,340.19
+P125,2025-12,Virtual Machines,6920.56
+P125,2025-12,Storage,1478.99
+P125,2025-12,Networking,560.83
+P125,2025-12,Azure Backup,690.51
+P125,2025-12,Azure Monitor,337.54
+P125,2026-01,Virtual Machines,6899.22
+P125,2026-01,Storage,1404.7
+P125,2026-01,Networking,545.16
+P125,2026-01,Azure Backup,696.68
+P125,2026-01,Azure Monitor,336.83
+P125,2026-02,Virtual Machines,6286.49
+P125,2026-02,Storage,1396.82
+P125,2026-02,Networking,517.04
+P125,2026-02,Azure Backup,676.35
+P125,2026-02,Azure Monitor,323.5
+P125,2026-03,Virtual Machines,6106.46
+P125,2026-03,Storage,1337.58
+P125,2026-03,Networking,521.17
+P125,2026-03,Azure Backup,644.66
+P125,2026-03,Azure Monitor,329.41
+P125,2026-04,Virtual Machines,6068.52
+P125,2026-04,Storage,1286.94
+P125,2026-04,Networking,472.36
+P125,2026-04,Azure Backup,609.76
+P125,2026-04,Azure Monitor,295.79
+P125,2026-05,Virtual Machines,5659.47
+P125,2026-05,Storage,1244.06
+P125,2026-05,Networking,468.62
+P125,2026-05,Azure Backup,594.85
+P125,2026-05,Azure Monitor,306.18
+P125,2026-06,Virtual Machines,5885.66
+P125,2026-06,Storage,1228.28
+P125,2026-06,Networking,446.35
+P125,2026-06,Azure Backup,558.87
+P125,2026-06,Azure Monitor,285.44
+P125,2026-07,Virtual Machines,5646.71
+P125,2026-07,Storage,1208.95
+P125,2026-07,Networking,439.12
+P125,2026-07,Azure Backup,533.15
+P125,2026-07,Azure Monitor,263.03
+P125,2026-08,Virtual Machines,4978.81
+P125,2026-08,Storage,1159.95
+P125,2026-08,Networking,428.09
+P125,2026-08,Azure Backup,535.58
+P125,2026-08,Azure Monitor,270.59
+P125,2026-09,Virtual Machines,4947.74
+P125,2026-09,Storage,1125.15
+P125,2026-09,Networking,393.95
+P125,2026-09,Azure Backup,513.22
+P125,2026-09,Azure Monitor,239.34
+P125,2026-10,Virtual Machines,4558.9
+P125,2026-10,Storage,1056.24
+P125,2026-10,Networking,393.61
+P125,2026-10,Azure Backup,464.64
+P125,2026-10,Azure Monitor,227.99
+P125,2026-11,Virtual Machines,4495.47
+P125,2026-11,Storage,1005.37
+P125,2026-11,Networking,378.83
+P125,2026-11,Azure Backup,455.8
+P125,2026-11,Azure Monitor,222.55
+P126,2025-11,Virtual Machines,4447.76
+P126,2025-11,Storage,948.74
+P126,2025-11,Networking,367.57
+P126,2025-11,Azure Virtual Desktop,1775.26
+P126,2025-12,Virtual Machines,4152.03
+P126,2025-12,Storage,891.54
+P126,2025-12,Networking,327.32
+P126,2025-12,Azure Virtual Desktop,1715.38
+P126,2026-01,Virtual Machines,4102.12
+P126,2026-01,Storage,837.83
+P126,2026-01,Networking,304.58
+P126,2026-01,Azure Virtual Desktop,1494.52
+P126,2026-02,Virtual Machines,3733.94
+P126,2026-02,Storage,781.6
+P126,2026-02,Networking,300.16
+P126,2026-02,Azure Virtual Desktop,1466.98
+P126,2026-03,Virtual Machines,3227.13
+P126,2026-03,Storage,712.39
+P126,2026-03,Networking,277.7
+P126,2026-03,Azure Virtual Desktop,1362.45
+P126,2026-04,Virtual Machines,3061.3
+P126,2026-04,Storage,697.23
+P126,2026-04,Networking,244.51
+P126,2026-04,Azure Virtual Desktop,1207.52
+P126,2026-05,Virtual Machines,2816.24
+P126,2026-05,Storage,639.28
+P126,2026-05,Networking,230.93
+P126,2026-05,Azure Virtual Desktop,1134.47
+P126,2026-06,Virtual Machines,2527.41
+P126,2026-06,Storage,556.83
+P126,2026-06,Networking,201.57
+P126,2026-06,Azure Virtual Desktop,1022.73
+P126,2026-07,Virtual Machines,2340.74
+P126,2026-07,Storage,534.41
+P126,2026-07,Networking,178.8
+P126,2026-07,Azure Virtual Desktop,966.08
+P127,2025-11,Virtual Machines,11969.29
+P127,2025-11,Storage,2734.21
+P127,2025-11,Networking,997.44
+P127,2025-11,Azure Virtual Desktop,4721.49
+P127,2025-12,Virtual Machines,11389.51
+P127,2025-12,Storage,2502.78
+P127,2025-12,Networking,910.45
+P127,2025-12,Azure Virtual Desktop,4675.03
+P127,2026-01,Virtual Machines,10841.08
+P127,2026-01,Storage,2355.01
+P127,2026-01,Networking,846.02
+P127,2026-01,Azure Virtual Desktop,4390.68
+P127,2026-02,Virtual Machines,9967.57
+P127,2026-02,Storage,2204.82
+P127,2026-02,Networking,825.31
+P127,2026-02,Azure Virtual Desktop,4038.62
+P127,2026-03,Virtual Machines,9226.39
+P127,2026-03,Storage,2098.56
+P127,2026-03,Networking,724.1
+P127,2026-03,Azure Virtual Desktop,3525.43
+P127,2026-04,Virtual Machines,8159.46
+P127,2026-04,Storage,1790.95
+P127,2026-04,Networking,670.02
+P127,2026-04,Azure Virtual Desktop,3502.98
+P127,2026-05,Virtual Machines,8020.47
+P127,2026-05,Storage,1632.23
+P127,2026-05,Networking,643.44
+P127,2026-05,Azure Virtual Desktop,2973.41
+P127,2026-06,Virtual Machines,7134.74
+P127,2026-06,Storage,1507.86
+P127,2026-06,Networking,533.99
+P127,2026-06,Azure Virtual Desktop,2802.74
+P127,2026-07,Virtual Machines,6431.41
+P127,2026-07,Storage,1314.89
+P127,2026-07,Networking,481.32
+P127,2026-07,Azure Virtual Desktop,2443.43
+P128,2026-03,Virtual Machines,2334.79
+P128,2026-03,Storage,501.48
+P128,2026-03,Networking,190.41
+P128,2026-03,Azure Backup,230.59
+P128,2026-04,Virtual Machines,2795.97
+P128,2026-04,Storage,613.61
+P128,2026-04,Networking,231.52
+P128,2026-04,Azure Backup,287.4
+P128,2026-05,Virtual Machines,3609.12
+P128,2026-05,Storage,742.11
+P128,2026-05,Networking,265.32
+P128,2026-05,Azure Backup,333.15
+P128,2026-06,Virtual Machines,4207.57
+P128,2026-06,Storage,902.19
+P128,2026-06,Networking,309.49
+P128,2026-06,Azure Backup,405.16
+P128,2026-07,Virtual Machines,4478.9
+P128,2026-07,Storage,1040.11
+P128,2026-07,Networking,372.85
+P128,2026-07,Azure Backup,444.71
+P128,2026-08,Virtual Machines,5038.03
+P128,2026-08,Storage,1142.89
+P128,2026-08,Networking,428.14
+P128,2026-08,Azure Backup,517.11
+P128,2026-09,Virtual Machines,5598.68
+P128,2026-09,Storage,1244.06
+P128,2026-09,Networking,462.85
+P128,2026-09,Azure Backup,573.4
+P128,2026-10,Virtual Machines,6525.41
+P128,2026-10,Storage,1334.85
+P128,2026-10,Networking,523.53
+P128,2026-10,Azure Backup,661.55
+P128,2026-11,Virtual Machines,6927.64
+P128,2026-11,Storage,1606.33
+P128,2026-11,Networking,579.66
+P128,2026-11,Azure Backup,694.91
+P129,2026-03,Virtual Machines,1166.69
+P129,2026-03,Storage,276.31
+P129,2026-03,Networking,96.82
+P129,2026-03,Azure Backup,126.27
+P129,2026-03,Azure Monitor,62.47
+P129,2026-03,Azure SQL Database,430.46
+P129,2026-04,Virtual Machines,1512.3
+P129,2026-04,Storage,342.99
+P129,2026-04,Networking,118.61
+P129,2026-04,Azure Backup,145.61
+P129,2026-04,Azure Monitor,73.35
+P129,2026-04,Azure SQL Database,506.5
+P129,2026-05,Virtual Machines,1751.2
+P129,2026-05,Storage,402.13
+P129,2026-05,Networking,138.0
+P129,2026-05,Azure Backup,185.7
+P129,2026-05,Azure Monitor,87.16
+P129,2026-05,Azure SQL Database,647.94
+P129,2026-06,Virtual Machines,2051.56
+P129,2026-06,Storage,454.36
+P129,2026-06,Networking,160.91
+P129,2026-06,Azure Backup,213.38
+P129,2026-06,Azure Monitor,101.58
+P129,2026-06,Azure SQL Database,767.11
+P129,2026-07,Virtual Machines,2440.44
+P129,2026-07,Storage,549.75
+P129,2026-07,Networking,202.3
+P129,2026-07,Azure Backup,244.4
+P129,2026-07,Azure Monitor,120.32
+P129,2026-07,Azure SQL Database,834.12
+P129,2026-08,Virtual Machines,2816.91
+P129,2026-08,Storage,576.96
+P129,2026-08,Networking,218.81
+P129,2026-08,Azure Backup,278.15
+P129,2026-08,Azure Monitor,135.16
+P129,2026-08,Azure SQL Database,951.6
+P129,2026-09,Virtual Machines,3072.81
+P129,2026-09,Storage,661.89
+P129,2026-09,Networking,233.32
+P129,2026-09,Azure Backup,293.01
+P129,2026-09,Azure Monitor,148.07
+P129,2026-09,Azure SQL Database,1071.05
+P129,2026-10,Virtual Machines,3361.21
+P129,2026-10,Storage,749.82
+P129,2026-10,Networking,258.49
+P129,2026-10,Azure Backup,337.2
+P129,2026-10,Azure Monitor,158.5
+P129,2026-10,Azure SQL Database,1179.84
+P129,2026-11,Virtual Machines,3542.89
+P129,2026-11,Storage,805.97
+P129,2026-11,Networking,286.26
+P129,2026-11,Azure Backup,365.71
+P129,2026-11,Azure Monitor,185.58
+P129,2026-11,Azure SQL Database,1251.92
+P130,2026-03,Virtual Machines,770.12
+P130,2026-03,Storage,175.49
+P130,2026-03,Networking,62.91
+P130,2026-03,Azure Backup,75.95
+P130,2026-03,Azure Site Recovery,63.59
+P130,2026-04,Virtual Machines,960.0
+P130,2026-04,Storage,207.65
+P130,2026-04,Networking,80.58
+P130,2026-04,Azure Backup,93.55
+P130,2026-04,Azure Site Recovery,76.44
+P130,2026-05,Virtual Machines,1131.67
+P130,2026-05,Storage,261.02
+P130,2026-05,Networking,94.82
+P130,2026-05,Azure Backup,117.74
+P130,2026-05,Azure Site Recovery,92.36
+P130,2026-06,Virtual Machines,1382.08
+P130,2026-06,Storage,290.17
+P130,2026-06,Networking,105.38
+P130,2026-06,Azure Backup,129.82
+P130,2026-06,Azure Site Recovery,108.28
+P130,2026-07,Virtual Machines,1603.2
+P130,2026-07,Storage,356.92
+P130,2026-07,Networking,129.14
+P130,2026-07,Azure Backup,160.32
+P130,2026-07,Azure Site Recovery,119.12
+P130,2026-08,Virtual Machines,1819.37
+P130,2026-08,Storage,404.32
+P130,2026-08,Networking,135.98
+P130,2026-08,Azure Backup,181.46
+P130,2026-08,Azure Site Recovery,139.74
+P130,2026-09,Virtual Machines,2001.13
+P130,2026-09,Storage,416.78
+P130,2026-09,Networking,161.19
+P130,2026-09,Azure Backup,186.62
+P130,2026-09,Azure Site Recovery,158.81
+P130,2026-10,Virtual Machines,2098.86
+P130,2026-10,Storage,448.02
+P130,2026-10,Networking,168.07
+P130,2026-10,Azure Backup,217.23
+P130,2026-10,Azure Site Recovery,175.63
+P130,2026-11,Virtual Machines,2330.96
+P130,2026-11,Storage,529.46
+P130,2026-11,Networking,192.3
+P130,2026-11,Azure Backup,240.16
+P130,2026-11,Azure Site Recovery,191.57

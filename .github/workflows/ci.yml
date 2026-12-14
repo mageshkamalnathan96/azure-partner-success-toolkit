@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test-and-report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tests (retention, health, plays, pipeline, dashboard)
+        run: pytest
+      - name: Build portfolio review, QBR packs and Excel workbook
+        run: python -m partnerkit.cli --as-of 2026-11-30 --out reports
+      - uses: actions/upload-artifact@v4
+        with:
+          name: partner-reports
+          path: reports/
